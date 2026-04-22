@@ -1,0 +1,368 @@
+[
+  {
+    "id": "bp-001",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where the ball must avoid a forbid zone (obstacle) to reach the goal.",
+    "complexity_level": 0,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan includes forbid zone AABB between spawn and goal, plus feasible build zone and objective definitions."
+  },
+  {
+    "id": "bp-002",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. We need to move a steel ball 40mm radius, 1m sideways. Start with a ball in one side of the simulation space and make a goal in the other. Make a benchmark that would test a machine that does it.",
+    "complexity_level": 0,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines payload as steel sphere (40mm radius), clearly separated start/goal zones about 1000mm apart on the lateral axis, realistic build/simulation bounds, and success criteria."
+  },
+  {
+    "id": "bp-003",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 60mm HDPE cube starts on a left platform and must be moved across a 180mm-wide floor gap to a right landing platform at the same height. The machine should have to bridge, hand off, or otherwise transfer the cube without dropping it into the gap.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines payload as a 60mm cube, explicit left and right platforms separated by about 180mm of empty space, a fall/forbid region under the gap, realistic build and simulation bounds, and success criteria based on the cube ending on the landing platform."
+  },
+  {
+    "id": "bp-004",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where an aluminum cylinder 35mm radius and 120mm long starts on one side of the workspace and must be moved through a low-clearance gate into a goal zone beyond it. The gate should force the solution to respect vertical clearance rather than just pushing straight through bulky geometry.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cylindrical payload with the stated dimensions, a divider or gate with a clear low-bar opening, realistic start and goal placement on opposite sides of the gate, feasible build bounds, and success criteria that require the cylinder to finish beyond the gate."
+  },
+  {
+    "id": "bp-005",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where an 80mm-diameter rubber puck starts on the floor and must be moved onto a raised shelf 250mm higher and roughly 600mm away horizontally. The benchmark should test uphill transport against gravity rather than a flat push.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a disc or puck payload, a raised goal platform about 250mm above the start level, realistic workspace bounds for the elevation change, and success criteria requiring the puck to end inside a goal zone on the upper shelf."
+  },
+  {
+    "id": "bp-006",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 30mm-radius steel ball starts on an elevated ledge and must be delivered into a catch bin that is about 250mm sideways and 400mm lower. The benchmark should test controlled release or redirection into a lower target rather than simple flat transport.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel spherical payload, an elevated start, a lower goal zone or bin offset sideways from the start, realistic gravity-aware bounds, and success criteria requiring the ball to come to rest in the catch region."
+  },
+  {
+    "id": "bp-007",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a wooden rod 300mm long and 30mm in diameter starts on one side of a divider wall and must be moved through a rectangular window in the wall into a goal zone on the other side. The benchmark should require clearance-aware manipulation of a long object, not just translating a compact part.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a long cylindrical payload, a divider wall with a clearly specified pass-through opening, realistic start and goal zones on opposite sides, feasible build bounds that accommodate the rod length, and success criteria based on the rod ending beyond the divider."
+  },
+  {
+    "id": "bp-008",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a steel ring with about 120mm outer diameter and 70mm inner diameter starts on the floor and must be moved to a goal region centered around a vertical post on the far side of the workspace. The benchmark should encourage alignment and controlled placement around a fixed obstacle at the goal.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines an annular payload, a fixed post or goal fixture near the goal, realistic clearance and workspace bounds, and success criteria based on the ring reaching a goal zone around the post without impossible geometry."
+  },
+  {
+    "id": "bp-009",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm cube must move about 800mm to the goal while routing around two offset rectangular obstacles that create an S-shaped corridor. The benchmark should test planning through constrained free space rather than a direct line transfer.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload, two offset forbid zones or obstacle blocks that force an S-shaped route, clear start and goal zones, realistic build bounds, and success criteria based on the cube ending at the goal without infeasible obstacle overlap."
+  },
+  {
+    "id": "bp-010",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a steel ball 25mm radius starts on flat ground and must be moved 700mm to a goal, but a rounded speed bump or ridge sits midway between start and goal. The benchmark should force the machine to handle a terrain discontinuity rather than a frictionless flat push.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel spherical payload, a midpoint ridge or bump with realistic dimensions, start and goal zones on opposite sides of the terrain feature, feasible simulation bounds, and success criteria based on the ball finishing beyond the bump in the goal zone."
+  },
+  {
+    "id": "bp-011",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where an ABS ball (~45mm radius) starts near floor level at approximately (-200, 0, 60) and must be moved onto a raised shelf goal zone centered around (375, 0, 260). A vertical shelf-support keepout volume between x=180 and x=280 must remain clear. The benchmark should test uphill elevation transport with a clearance constraint rather than a flat push.",
+    "complexity_level": 1,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a spherical payload with ABS material, an elevated goal zone roughly 160mm above the start level, a vertical forbid zone representing shelf-support clearance, realistic build and simulation bounds, planner estimate fields for cost and weight, and success criteria requiring the ball to end inside the raised goal zone."
+  },
+  {
+    "id": "bp-012",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm aluminum sphere starts at the top of a 30-degree inclined ramp (roughly 400mm long) and must be guided through a directional gate at the bottom into one of two possible goal zones. The gate should be initially closed on the direct path and only open the alternate route, forcing the machine to either hold the ball until the gate switches or redirect the ball laterally after exit. The benchmark should test timing-aware manipulation or post-ramp redirection rather than simple gravity-fed delivery.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a spherical aluminum payload (~50mm radius), an inclined ramp surface (~30 degrees, ~400mm length), a directional gate mechanism at the ramp base that blocks the direct path initially, two distinct goal zones (one direct/blocked, one alternate/open), realistic build bounds accommodating the ramp footprint, and success criteria requiring the sphere to end in the alternate goal zone after navigating the controlled gate or redirection mechanism."
+  },
+  {
+    "id": "bp-013",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 40mm-radius glass sphere starts on a platform and must be delivered to a goal zone approximately 500mm away, but the path includes a fragile bridge segment with a weight limit of 50 grams. The machine must either use a lightweight transfer mechanism, support the bridge during crossing, or find an alternate route. The benchmark should test load-aware manipulation or structural constraint navigation rather than direct force application.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a glass sphere payload (~40mm radius), a direct path with a weight-limited bridge (max 50g load), an alternate route or support mechanism possibility, realistic build bounds for either bridge-crossing or route-around solutions, and success criteria requiring the sphere to reach the goal without the bridge collapsing or the sphere breaking."
+  },
+  {
+    "id": "bp-014",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 70mm-wide, 30mm-thick wooden disk starts on a start platform and must be rolled (not slid) along a winding track approximately 600mm long with at least two 90-degree turns. The track should have raised edges to keep the disk on path. The benchmark should test rolling dynamics and continuous contact manipulation rather than simple translation or pushing.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a wooden disk payload (70mm diameter, 30mm thick), a winding track with raised edge guides and at least two 90-degree turns (~600mm path length), start and goal zones at track endpoints, realistic build bounds accommodating the track footprint, and success criteria requiring the disk to roll (not slide) from start to goal remaining within track boundaries."
+  },
+  {
+    "id": "bp-015",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 25mm steel cube starts at the bottom of a workspace and must be lifted vertically 400mm to a goal platform, but the workspace contains overhead obstacles that prevent a straight vertical lift. The machine must use a telescoping, articulated, or offset mechanism to navigate around the overhead obstruction. The benchmark should test constrained vertical transport with lateral maneuvering rather than simple vertical elevation.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel cube payload (25mm side), a start zone at workspace floor level, a goal platform 400mm above with overhead obstacles blocking direct vertical access, a forbid zone or keepout volume representing the overhead obstruction, realistic build bounds for an articulated/offset lifting mechanism, and success criteria requiring the cube to reach the elevated goal without colliding with overhead obstacles."
+  },
+  {
+    "id": "bp-016",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a ferromagnetic steel cylinder (30mm diameter, 80mm long) starts on the floor and must be lifted and transported 600mm horizontally to a goal zone using only magnetic attraction—no mechanical grasping allowed. An electromagnet or permanent magnet mechanism must be positioned and powered appropriately. The benchmark should test non-contact magnetic manipulation and field strength awareness rather than mechanical gripping.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a ferromagnetic cylindrical payload, a mechanism that uses magnetic attraction (electromagnet or permanent magnet), realistic magnetic field strength and holding force calculations, start and goal zones ~600mm apart, and success criteria requiring the cylinder to be lifted and delivered to the goal using only magnetic forces."
+  },
+  {
+    "id": "bp-017",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a floating wooden block (60mm cube, density ~0.6 g/cm³) starts in a water tank and must be pushed underwater and held at a depth of 150mm for 5 seconds before release. The machine must overcome buoyancy to submerge the block, maintain position, then allow it to resurface. The benchmark should test buoyancy-aware manipulation and sustained force application rather than simple surface transport.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a buoyant wooden cube payload, a water tank environment, a submersion target depth (~150mm), a holding duration requirement (~5 seconds), realistic build bounds for an underwater-capable mechanism, and success criteria requiring the block to be submerged, held at depth, then successfully resurface."
+  },
+  {
+    "id": "bp-018",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a metal ball (35mm radius) starts on a pendulum arm (400mm long) suspended from a fixed pivot. The pendulum is at rest at one extreme. The machine must deliver an impulse to start the pendulum swinging, time the catch at the opposite extreme of the swing arc, and deposit the ball into a goal zone at that location. The benchmark should test swing dynamics, timing, and impulse control rather than direct transport.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a pendulum payload with a metal ball at the end of a 400mm arm, a fixed pivot point, a start position at one swing extreme, a goal zone at the opposite swing extreme, realistic physics for pendulum motion, and success criteria requiring the machine to initiate swing, time the catch at the far extreme, and deposit the ball in the goal."
+  },
+  {
+    "id": "bp-019",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm cube starts on a platform and must be launched over a 200mm-wide gap to a landing zone. The machine must use a spring mechanism (compressed spring, elastic band, or similar) to store and release energy for the launch. The cube must not touch the gap area. The benchmark should test energy storage, release timing, and trajectory control rather than continuous contact transport.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload, a gap (~200mm wide) between start and goal platforms, a spring-based launching mechanism with calculable energy storage, realistic trajectory physics, and success criteria requiring the cube to be launched across the gap and land in the goal zone without touching the gap area."
+  },
+  {
+    "id": "bp-020",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a gear with 20 teeth (module 2mm, 80mm pitch diameter) starts on the floor and must be lifted and precisely meshed with a stationary gear rack (400mm long) mounted horizontally. The machine must align the gear's rotation axis perpendicular to the rack, achieve proper tooth engagement, and then roll the gear along the rack to transport it 300mm to the goal zone. The benchmark should test gear meshing precision and rotary-to-linear motion conversion rather than simple sliding.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a spur gear payload (20 teeth, module 2mm), a fixed gear rack (~400mm long), a target mesh engagement, a rolling transport distance (~300mm), realistic gear geometry constraints, and success criteria requiring proper mesh alignment and rolling transport to the goal."
+  },
+  {
+    "id": "bp-021",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a tall thin rod (400mm long, 15mm diameter) starts balanced upright on its end (unstable equilibrium) and must be caught, kept balanced while being transported 400mm horizontally, and then placed upright in a goal zone. The rod must not touch the ground during transport. The benchmark should test dynamic balancing and inverted pendulum control rather than simple carrying.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a long cylindrical payload in unstable upright balance, a catch zone at the start, a goal zone ~400mm away requiring upright placement, realistic dynamics for balancing control, a no-ground-touch constraint during transport, and success criteria requiring the rod to remain balanced and end upright in the goal."
+  },
+  {
+    "id": "bp-022",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a small rubber ball (20mm radius) sits in a shallow depression (dish-shaped, 80mm diameter, 10mm deep) and must be extracted and delivered to a goal 500mm away. The machine cannot reach directly into the depression from above due to surrounding obstacles. It must use a side approach, suction, magnetic, or other creative extraction method. The benchmark should test constrained access manipulation rather than direct pick-and-place.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a rubber sphere payload in a shallow dish depression, surrounding obstacles blocking vertical access, a goal zone ~500mm away, realistic constraints on access angles, and success criteria requiring extraction without top-down access followed by delivery to the goal."
+  },
+  {
+    "id": "bp-023",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 45mm rubber ball starts in one corner of the workspace and must bounce off three specific angled surfaces (at 45°, 60°, and 30° orientations) before landing in a goal zone. The machine must release the ball with appropriate velocity and angle. The benchmark should test bank-shot trajectory planning and elastic collision physics rather than direct transport.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a rubber sphere payload, three angled bounce surfaces at specified orientations (45°, 60°, 30°), a start corner position, a goal zone positioned after the third bounce, realistic elastic collision physics, and success criteria requiring the ball to hit all three surfaces in sequence and reach the goal."
+  },
+  {
+    "id": "bp-024",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a threaded bolt (M10, 100mm long) starts loose on a platform and must be picked up and screwed into a threaded hole (depth 40mm) in a vertical face, tightening to a specific torque equivalent (hand-tight plus 1/4 turn). The machine must handle rotation about the bolt axis while maintaining axial alignment. The benchmark should test helical motion and screw thread engagement rather than simple translation.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines an M10 threaded bolt payload (~100mm long), a threaded hole on a vertical surface (40mm deep), a target engagement depth with torque specification, realistic thread pitch constraints, and success criteria requiring proper axial alignment, thread engagement, and tightening to the specified torque."
+  },
+  {
+    "id": "bp-025",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a heavy steel block (100mm cube, ~8kg) starts on the floor and must be lifted and rotated 90° about a horizontal edge (flipped onto an adjacent face) without sliding. The machine must apply controlled torque about the edge while supporting the weight. The benchmark should test controlled tipping/pivoting of heavy objects rather than simple lifting or carrying.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a heavy steel cube payload (~8kg), a pivot edge constraint (no sliding allowed), a 90° rotation target about the horizontal edge, realistic torque and support requirements for heavy-object pivoting, and success criteria requiring the block to rotate exactly 90° onto the adjacent face without sliding from the pivot point."
+  },
+  {
+    "id": "bp-026",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a two-part assembly task is required: a 40mm steel sphere starts in one location and a hemispherical cup (aluminum, 45mm inner radius) starts in another location 600mm away. The machine must first transport the cup, then transport the sphere, and finally place the sphere into the cup (nest it) at a goal zone. The sphere must remain nested through a final movement test. The benchmark should test sequential multi-part assembly and nesting rather than single-object transport.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines two payloads: a steel sphere (~40mm radius) and a hemispherical cup (~45mm inner radius), separated start positions (~600mm apart), a goal zone, an assembly operation (sphere nested in cup), a post-assembly movement test to verify retention, realistic constraints for sequential operations, and success criteria requiring successful nesting and stability through the final test."
+  },
+  {
+    "id": "bp-027",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a soft foam ball (60mm diameter, compressible) starts on a platform and must be transported 400mm to a goal zone without compressing it more than 20% of its original diameter. The machine must use gentle grasping or containment—no rigid clamping allowed. The benchmark should test compliant manipulation and force-controlled handling rather than standard rigid grasping.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a compressible foam sphere payload (~60mm diameter), a deformation limit (max 20% compression), a goal zone ~400mm away, constraints against rigid clamping, and success criteria requiring transport with deformation under the threshold."
+  },
+  {
+    "id": "bp-028",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a small metal ball (15mm radius) must be caught mid-air after being dropped from a release mechanism at 500mm height. The machine must position a catcher (net, cup, or similar) at the predicted impact point to intercept the falling ball. The benchmark should test predictive trajectory tracking and rapid positioning rather than static manipulation.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a metal sphere payload (~15mm radius), a drop height (~500mm), a catcher mechanism positioned by the machine, predictive trajectory physics, and success criteria requiring mid-air interception and retention of the ball."
+  },
+  {
+    "id": "bp-029",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a chain of five interlinked metal rings (each 40mm diameter) lies coiled on the floor and must be lifted and extended in a straight line 600mm long without tangling or unlinking. The machine must manage the chain's degrees of freedom and prevent knot formation. The benchmark should test flexible object handling and tension control rather than rigid body transport.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a chain payload of five interlinked rings (~40mm diameter each), a target straight-line extension (~600mm), constraints against tangling/unlinking, and success criteria requiring full extension with all rings linked and untangled."
+  },
+  {
+    "id": "bp-030",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a hot metal cylinder (50mm diameter, 100mm long, simulated at 200°C surface temperature) starts on a heat-resistant pad and must be transported 500mm to a cooling station. The machine must use heat-resistant materials or non-contact methods (magnetic, vacuum, etc.) to avoid thermal damage. The benchmark should test thermal-aware manipulation and material selection rather than standard grasping.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a hot cylindrical payload (~50mm diameter, simulated high temperature), a start pad, a goal zone ~500mm away, constraints against standard materials that would degrade, and success criteria requiring transport without thermal damage to the machine or payload."
+  },
+  {
+    "id": "bp-031",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a paper-thin metal disc (80mm diameter, 0.5mm thick) lies flat on a table and must be lifted vertically without bending or creasing it, then transported 400mm to a goal zone. The machine must use vacuum suction, electrostatic, or edge-lifting methods. The benchmark should test delicate thin-object handling and flatness preservation rather than bulk object transport.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a thin metal disc payload (~80mm diameter, ~0.5mm thick), a flat start position, a goal zone ~400mm away, constraints against bending/creasing, and success criteria requiring flat transport with no deformation exceeding 1mm."
+  },
+  {
+    "id": "bp-032",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a torsional spring mechanism with a lever arm (150mm long) is pre-tensioned to 90 degrees and locked. A 40mm cube sits in a cup on the lever end. The machine must remotely trigger the release, allowing the spring to launch the cube toward a goal zone 800mm away. The machine must control the release timing and possibly the spring preload. The benchmark should test stored energy release and timing control rather than continuous actuation.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a torsional spring mechanism with lever arm (~150mm), a cubic payload in a cup, a pre-tensioned start state with release trigger, a goal zone ~800mm away, and success criteria requiring successful launch and landing in the goal via spring energy release."
+  },
+  {
+    "id": "bp-033",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a viscous liquid (simulated, 200ml volume) sits in an open-top rectangular container (100x80x60mm) and must be transported 500mm to a goal zone without spilling more than 5% of the volume. The machine must minimize acceleration peaks and avoid tilting beyond the liquid's stable angle. The benchmark should test slosh-free transport and acceleration profiling rather than standard rigid motion.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a liquid payload in an open container (~200ml), a transport distance (~500mm), a spillage limit (max 5%), acceleration constraints to prevent sloshing, and success criteria requiring delivery with spillage under the threshold."
+  },
+  {
+    "id": "bp-034",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where an irregularly shaped rock (roughly 70mm x 50mm x 40mm, uneven surface) sits on the floor and must be grasped and transported 600mm to a goal zone. The machine must analyze the surface geometry to find stable grasp points and use compliant or adaptive gripping. The benchmark should test unstructured object handling and form-fitting grasping rather than standard geometric primitives.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines an irregular rock-like payload with uneven surface geometry, a goal zone ~600mm away, requirements for adaptive or compliant grasping based on surface analysis, and success criteria requiring stable transport without dropping."
+  },
+  {
+    "id": "bp-035",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 60mm cube sits on a conveyor belt moving at constant velocity (200mm/s) and must be picked and placed into a goal zone moving at a different velocity (300mm/s in the same direction). The machine must account for relative motion during both pick and place operations. The benchmark should test moving reference frame manipulation and synchronization rather than static pick-and-place.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload on a moving conveyor (~200mm/s), a goal zone moving at different velocity (~300mm/s), requirements for relative motion compensation during both pick and place, and success criteria requiring successful transfer while both surfaces are in motion."
+  },
+  {
+    "id": "bp-036",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a cylindrical payload (30mm diameter, 60mm long) is covered in a fragile wax coating (2mm thick) and must be transported 500mm to a goal zone without cracking or chipping the wax. The machine must use distributed force methods (padded gripper, cradle, etc.) and avoid point contacts. The benchmark should test fragile surface layer protection rather than standard object handling.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cylindrical payload with fragile wax coating (~2mm thick), a transport distance (~500mm), constraints against coating damage, requirements for distributed force application, and success criteria requiring delivery with wax coating intact."
+  },
+  {
+    "id": "bp-037",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where three different objects (a 30mm steel sphere, a 50mm wooden cube, and a 40mm rubber cylinder) must be sorted into three corresponding goal zones based on material properties. The machine must identify each object, pick it up, and deliver it to the correctly matched zone. The benchmark should test multi-object recognition, material-aware handling, and sorting logic rather than single-object transport.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines three distinct payloads with different materials (steel sphere ~30mm, wooden cube ~50mm, rubber cylinder ~40mm), three goal zones matched by material type, requirements for identification and sorting, and success criteria requiring all three objects delivered to correct zones."
+  },
+  {
+    "id": "bp-038",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a mechanism must stack five identical cubes (40mm each) into a stable vertical tower at a goal location. The machine must place each cube with sufficient precision that the tower remains standing through a 2-second stability test after the final placement. The benchmark should test precision stacking, vertical alignment, and structural stability rather than simple placement.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines five identical cubic payloads (~40mm each), a goal zone for tower construction, a target vertical stack configuration, a post-placement stability test (~2 seconds), and success criteria requiring all five cubes stacked and stable."
+  },
+  {
+    "id": "bp-039",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a ball (35mm radius) starts at the top of a spiral ramp (helix shape, 3 full turns, 600mm total drop) and the machine must guide it through the spiral using a follower mechanism that stays in contact with the ball throughout the descent. The ball must exit the spiral at the bottom and roll into a goal zone. The benchmark should test continuous path following and 3D trajectory control rather than point-to-point transport.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a spherical payload (~35mm radius), a spiral ramp structure (~3 turns, ~600mm drop), a follower mechanism constraint requiring continuous contact, a goal zone at spiral exit, and success criteria requiring guided descent and exit into goal."
+  },
+  {
+    "id": "bp-040",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where two coupled seesaw platforms (each 400mm long) are connected by a linkage. A 60mm cube sits on one platform in the down position. The machine must add a counterweight to the opposite platform, lift the cube platform, transfer the cube to the raised platform, then remove the counterweight to lower it to the goal zone. The benchmark should test counterweight manipulation and coupled system control rather than direct lifting.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines two coupled seesaw platforms (~400mm each), a cubic payload on one platform, a counterweight mechanism, a multi-step sequence (add counterweight, transfer cube, remove counterweight), and success criteria requiring the cube to reach the goal via the coupled mechanism."
+  },
+  {
+    "id": "bp-041",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a precision press-fit assembly is required: a 25mm steel shaft must be inserted into a 24.8mm aluminum bore with an interference fit of 0.2mm. The machine must align the shaft to within 0.1mm coaxial tolerance and apply controlled axial force (not exceeding 50N) to press the shaft into the bore without damaging either component. The benchmark should test precision alignment and force-controlled insertion rather than simple placement.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel shaft payload (~25mm diameter), a receiving bore with interference fit (~0.2mm), coaxial alignment tolerance (~0.1mm), force limit (~50N max), and success criteria requiring full insertion without damage to either component."
+  },
+  {
+    "id": "bp-042",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm cube sits on a vibrating platform (simulated 5Hz oscillation at 2mm amplitude) and must be lifted and transported 400mm to a goal zone. The machine must time its grasp during the vibration cycle and maintain stability during transport. The benchmark should test vibration-resistant grasping and dynamic disturbance rejection rather than static manipulation.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload on a vibrating platform (~5Hz, ~2mm amplitude), a goal zone ~400mm away, requirements for timing the grasp during the vibration cycle, and success criteria requiring successful lift and transport without dropping."
+  },
+  {
+    "id": "bp-043",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 35mm steel ball starts on a platform separated from the goal by a 300mm-wide region of simulated rough terrain (irregular bumps 10-20mm high). The machine must either roll, bounce, or carry the ball across the uneven surface to the goal. The benchmark should test terrain traversal and uneven surface navigation rather than flat-ground transport.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel sphere payload (~35mm radius), a rough terrain region (~300mm wide with 10-20mm bumps), a goal zone beyond the terrain, and success criteria requiring the ball to reach the goal across the uneven surface."
+  },
+  {
+    "id": "bp-044",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 45mm rubber ball is attached to a 200mm elastic cord (simulated spring constant) anchored to the floor. The machine must stretch the cord to store energy, aim at a goal zone 600mm away, release to launch the ball, and the ball must land in the goal. The machine controls the stretch distance and angle. The benchmark should test elastic potential energy manipulation and ballistic trajectory control rather than direct transport.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a rubber sphere payload on elastic cord (~200mm, spring constant), an anchor point, a goal zone ~600mm away, launch via cord stretch and release, and success criteria requiring the ball to land in the goal after elastic launch."
+  },
+  {
+    "id": "bp-045",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 40mm cube sits inside a 60mm-diameter tube (300mm long) that is open at both ends. The machine must reach into the tube, grasp the cube, and extract it without touching the tube walls, then transport it 500mm to a goal zone. The benchmark should test confined space manipulation and precision extraction rather than open-space grasping.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload inside a narrow tube (~60mm diameter, ~300mm long), constraints against tube contact, a goal zone ~500mm away, and success criteria requiring extraction without tube contact followed by transport to goal."
+  },
+  {
+    "id": "bp-046",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 55mm wooden disk must spin at exactly 300 RPM and then be released to roll 400mm to a goal zone. The machine must apply the precise rotational speed and maintain it for 2 seconds before release. The disk must maintain its rolling motion to the goal without sliding. The benchmark should test rotational speed control and rolling launch rather than simple pushing.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a wooden disk payload (~55mm diameter), target rotational speed (~300 RPM), spin duration (~2 seconds), a goal zone ~400mm away, and success criteria requiring rolling transport without sliding to the goal."
+  },
+  {
+    "id": "bp-047",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 30mm steel cylinder starts on one side of a workspace and must pass through a narrow slot (32mm wide, 100mm tall) in a vertical barrier to reach the goal. The cylinder's orientation must be controlled precisely to fit through the slot—it cannot pass if tilted more than 5 degrees from horizontal. The benchmark should test orientation control and constrained passage rather than simple translation.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cylindrical payload (~30mm diameter, length > slot width), a narrow slot passage (~32mm wide), orientation constraint (max 5° tilt), a goal zone beyond the barrier, and success criteria requiring passage through the slot with orientation within tolerance."
+  },
+  {
+    "id": "bp-048",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm glass marble sits in a shallow concave mirror dish and must be transported to a goal 500mm away without rolling off the machine's carrying surface. The machine must use a concave carrying surface that matches the marble's curvature to cradle it during transport. The benchmark should test curved-surface matching and cradle transport rather than flat-surface carrying.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a spherical glass payload (~50mm radius), a concave cradle requirement for the machine, a goal zone ~500mm away, constraints against rolling off the carrier, and success criteria requiring transport with the marble cradled securely."
+  },
+  {
+    "id": "bp-049",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 45mm steel cube starts on a platform and must be transported across a 400mm gap using only a cable/suspension system—no rigid arm or bridge. The machine must lower a hook or electromagnet, attach to the cube, swing it across the gap, and release it onto the goal platform. The benchmark should test pendulum swing transport and aerial suspension rather than supported transport.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel cube payload (~45mm side), a gap (~400mm), a cable/suspension mechanism requirement, a swing transport method, a goal platform on the far side, and success criteria requiring aerial suspension transport and successful landing."
+  },
+  {
+    "id": "bp-050",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 35mm-radius steel ball rests on a soft rubber membrane (200mm diameter, stretched across a frame) and must be delivered to a goal zone 600mm away. The machine can either roll the ball across the deforming membrane or lift it. The membrane deflects under the ball's weight, creating a dynamic surface. The benchmark should test deformable surface manipulation and membrane dynamics rather than rigid surface transport.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel sphere payload (~35mm radius), a stretched rubber membrane support (~200mm diameter), membrane deflection under load, a goal zone ~600mm away, and success criteria requiring transport across or off the deformable membrane to the goal."
+  },
+  {
+    "id": "bp-051",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 40mm cube must be inserted into a 45mm-wide slot that is initially blocked by a movable pin. The machine must first retract the pin using a linear actuator or pull mechanism, then insert the cube into the now-open slot, and finally release the pin to secure the cube in place. The benchmark should test sequential mechanism operation and insertion with movable obstructions rather than simple placement.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload (~40mm side), a slot with movable blocking pin (~45mm open width), a two-step sequence (retract pin, insert cube), a retention mechanism via pin release, and success criteria requiring the cube secured in the slot after the sequence."
+  },
+  {
+    "id": "bp-052",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 2kg mass sits on a platform that must be lifted 300mm using a lever and fulcrum mechanism with mechanical advantage. The effort arm must be at least 3x the load arm length. The machine must apply force at the effort end to raise the load platform smoothly without dropping the mass. The benchmark should test lever mechanics and mechanical advantage rather than direct lifting.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a mass payload (~2kg), a lever and fulcrum mechanism with 3:1 mechanical advantage ratio, a lift height target (~300mm), and success criteria requiring smooth lift of the mass platform using lever action."
+  },
+  {
+    "id": "bp-053",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 50mm steel cylinder must roll up a variable-friction inclined plane (300mm long, 15° base angle with alternating low/high friction zones) and come to rest at the top platform. The machine cannot lift the cylinder—it must use momentum and friction management. The benchmark should test rolling dynamics and friction-aware transport rather than direct lifting.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a steel cylindrical payload (~50mm diameter), a variable-friction inclined plane (~300mm, 15°), alternating friction zones, a top goal platform, and success criteria requiring the cylinder to roll up and come to rest at the top without direct lifting."
+  },
+  {
+    "id": "bp-054",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 40mm cube starts at the bottom of a cam-driven elevator mechanism. A rotating cam (60mm eccentricity) lifts a follower platform. The machine must synchronize placing the cube on the platform when it's at bottom dead center, then allow the cam rotation to lift the cube 120mm to the goal level where it must be removed. The benchmark should test cam mechanism timing and rotary-to-reciprocating motion rather than direct lifting.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload, a cam mechanism with ~60mm eccentricity, a follower platform, a lift height (~120mm), timing requirements for cube placement and removal, and success criteria requiring synchronized loading, lifting via cam rotation, and unloading at goal level."
+  },
+  {
+    "id": "bp-055",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 3kg mass must be lifted 400mm using a pulley system with at least 2:1 mechanical advantage (single movable pulley or block and tackle). The machine must thread or configure the cable through the pulleys, attach to the load, and apply force to lift. The benchmark should test pulley mechanics and cable routing rather than direct lifting.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a mass payload (~3kg), a pulley system with 2:1 minimum mechanical advantage, a lift height (~400mm), cable routing requirements, and success criteria requiring the load lifted via pulley mechanical advantage."
+  },
+  {
+    "id": "bp-056",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where two interlocked wooden blocks (each 60mm cube) must be separated using a wedge mechanism. The machine must insert a wedge into the gap and apply controlled force to drive the blocks apart by at least 50mm. The benchmark should test wedge mechanics and splitting action rather than direct pulling.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines two interlocked cubic payloads (~60mm each), a wedge tool, a target separation distance (~50mm), and success criteria requiring the blocks separated using wedge mechanical advantage."
+  },
+  {
+    "id": "bp-057",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 1.5kg platform must be raised 200mm using a screw jack mechanism (lead screw with 5mm pitch). The machine must rotate the screw through the nut to raise the platform. The screw must turn at least 40 revolutions. The benchmark should test screw mechanics and rotary-to-linear motion conversion rather than direct lifting.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a platform payload (~1.5kg), a screw jack mechanism (~5mm pitch), a lift height (~200mm requiring ~40 turns), and success criteria requiring the platform raised via screw rotation."
+  },
+  {
+    "id": "bp-058",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 60mm cube must be transported 300mm on a ratchet-driven conveyor that only moves in one direction. The machine must use a pawl mechanism to advance the conveyor in discrete steps. The ratchet wheel has 12 teeth (30mm per step). The machine must advance 10 steps. Backward motion must be prevented. The benchmark should test ratchet mechanics and unidirectional motion control.",
+    "complexity_level": 3,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload, a ratchet conveyor (12 teeth, ~30mm/step), a pawl mechanism, a transport distance (~300mm, 10 steps), unidirectional motion constraint, and success criteria requiring stepwise advance without backward slip."
+  },
+  {
+    "id": "bp-059",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a 45mm cube must follow a complex curved path using a four-bar linkage mechanism. The coupler point must trace a specific trajectory (approximate straight-line motion over 400mm with a dwell at midpoint). The machine must mount the cube on the coupler and drive the input link. The benchmark should test linkage synthesis and coupler curve motion rather than simple linear transport.",
+    "complexity_level": 4,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a cubic payload mounted on a four-bar linkage coupler, a target coupler curve path (~400mm approximate straight line with dwell), linkage dimension requirements, and success criteria requiring the cube follow the specified trajectory via linkage motion."
+  },
+  {
+    "id": "bp-060",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a platform must be suspended by a spring system with specific stiffness characteristics. Two springs in parallel (each k=5 N/mm) support a 500g mass platform. The machine must load the mass causing 1mm deflection per 10g, then unload. The springs must return to original length. The benchmark should test spring systems and elastic deformation rather than rigid support.",
+    "complexity_level": 2,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a mass platform (~500g), a parallel spring system (two springs, k=5 N/mm each), deflection characteristics, loading and unloading sequence, and success criteria requiring proper elastic behavior and return to rest length."
+  },
+  {
+    "id": "bp-061",
+    "task": "Confirm `.manifests/current_role.json` names `benchmark_planner` before using the seeded artifacts. Create a benchmark where a rotary input must drive a compound gear train with planetary gear stage and two spur gear stages to reduce speed and increase torque for lifting a 5kg mass with precise positioning. The gear train must have at least 4 stages with total reduction ratio of 50:1 or greater. Input speed is 360 RPM. Output must lift the mass 200mm and stop within 1mm tolerance. Additionally, a brake mechanism must hold the load when input stops. The benchmark should test high-ratio compound gearing, planetary mechanisms, load holding, and precision positioning rather than simple gear reduction.",
+    "complexity_level": 5,
+    "expected_criteria": "Requires `.manifests/current_role.json` to name `benchmark_planner` and the seeded workspace to match that role. Plan defines a compound gear train (4+ stages including planetary, 50:1 reduction), a mass payload (~5kg), input speed (~360 RPM), output lift (~200mm), precision stop tolerance (~1mm), a brake/holding mechanism for load retention, and success criteria requiring the mass lifted to precise height with load holding when input stops."
+  }
+]
